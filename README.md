@@ -122,6 +122,9 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 - **[HostDeFi](https://github.com/verixiaapps/nexus-dex)** [![Stars](https://img.shields.io/github/stars/verixiaapps/nexus-dex?style=social&color=white)](https://github.com/verixiaapps/nexus-dex/stargazers) 🛡️  
   Open-source multi-chain token risk scanner and markets explorer — instant on-chain safety grades for Solana and EVM tokens, plus a machine-payable x402 API.
 
+- **[SolWhale Watch](https://github.com/solwhalelabs/solwhale-watch)** [![Stars](https://img.shields.io/github/stars/solwhalelabs/solwhale-watch?style=social&color=white)](https://github.com/solwhalelabs/solwhale-watch/stargazers) 🐋  
+  Read-only Python scanner that samples recent finalized Solana blocks for large SOL and SPL-token transfers and writes JSONL, Markdown and HTML reports. MIT, MVP v0.1; a sampler, not a full indexer.
+
 ---
 
 ### 🛠️ Additional Open-Source Developer Tools & Data Pipelines
