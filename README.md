@@ -58,6 +58,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 | **[Bitquery](https://bitquery.io/)** | ~$50M Valuation / ~$8M ARR | $49 / month (Developer Plan) | Free Forever: 10,000 points/month GraphQL query limit | Multi-chain GraphQL APIs and DEX WebSocket data streams. |
 | **[Arkham](https://www.arkhamintelligence.com/)** | ~$300M Token MCap / ~$5M ARR | Custom Enterprise API tier | Free Forever: Unlimited public entity intelligence & deanonymization platform | Deanonymization platform tracking entity wallets and real-time alerts. |
 | **[Flipside](https://flipsidecrypto.xyz/)** | ~$30M Funding / ~$5M ARR | $150 / month (Pro API Tier) | Free Forever: Unlimited SQL queries & community data bounties | SQL data platform with community-driven analytics and data science bounties. |
+| **[IMBA Wallet KYT & Agent API](https://api-docs.imbawallet.com/agent)** | Private (Asha Wallet LLC) | Pay-as-you-go per KYT check ($0/mo base) | Free keyless docs MCP (`https://imbawallet.com/mcp/docs`) & OpenAPI 3.0.3 (`https://imbawallet.com/openapi/agent.json`) | Ed25519-signed API & Streamable HTTP MCP (`https://github.com/IMBAwallet/agent-mcp`) for paid KYT crypto address risk screening across TRON USDT, ETH, and BTC alongside prepaid spend-only agent cards. |
 
 ---
 
