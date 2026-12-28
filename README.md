@@ -113,6 +113,9 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 - **[ofi-chain-forensics](https://github.com/Ciprian-LocalPulse/ofi-chain-forensics-en)** [![Stars](https://img.shields.io/github/stars/Ciprian-LocalPulse/ofi-chain-forensics-en?style=social&color=white)](https://github.com/Ciprian-LocalPulse/ofi-chain-forensics-en/stargazers) 🔎  
   Python library for blockchain money-laundering detection and transaction graph analysis implementing address clustering and risk scoring.
 
+- **[Open Blockchain AML](https://github.com/randomfish-svg/Open-Blockchain-AML)** [![Stars](https://img.shields.io/github/stars/randomfish-svg/Open-Blockchain-AML?style=social&color=white)](https://github.com/randomfish-svg/Open-Blockchain-AML/stargazers) 🛡️<br>
+  Python desktop app and local REST API for wallet screening, sanctions checks and first-hop analysis on Bitcoin and supported EVM networks.
+
 - **[Chainslake](https://github.com/chainslake/chainslake)** [![Stars](https://img.shields.io/github/stars/chainslake/chainslake?style=social&color=white)](https://github.com/chainslake/chainslake/stargazers) 🏢  
   Self-hosted blockchain data warehouse built on Apache Spark, Trino, and Delta Lake, offering an on-premise alternative to commercial SQL platforms.
 
